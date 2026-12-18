@@ -1,0 +1,7 @@
+// This is a placeholder file for the main entrypoint in the column-store-engine.
+#include <column_store.h>
+
+int main() {
+	// Entry point for the application.
+	return 0;
+}

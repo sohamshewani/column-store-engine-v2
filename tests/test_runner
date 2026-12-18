@@ -1,0 +1,10 @@
+#!/bin/bash
+
+# Run all tests
+make test
+
+# Run unit tests
+make test_unit
+
+# Run integration tests
+make test_integration
